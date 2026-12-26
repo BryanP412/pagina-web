@@ -38,7 +38,7 @@ export const productsData = [
 
   
   ...withGroup('seguridad_electronica', [
-     { name: 'Lector de tarjetas RFID para control de acceso de la marca ZKTeco', category: 'control de acceso' },
+     { name: 'Lector de tarjetas RFID para control de acceso de la marca ZKTeco', category: 'control de acceso' }
   ]),
 
 
